@@ -1,0 +1,5 @@
+co\unicauca\tallermicrokernel\bussines\ProjectService.class
+co\unicauca\tallermicrokernel\bussines\ReportService.class
+co\unicauca\tallermicrokernel\plugin\manager\ReportPluginManager.class
+co\unicauca\tallermicrokernel\presentation\Console.class
+co\unicauca\tallermicrokernel\app\Application.class
